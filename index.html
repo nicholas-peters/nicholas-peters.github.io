@@ -62,6 +62,24 @@
                 <h2>Projects</h2>
                 <div class="projects">
                     <article class="card">
+                        <h3>SpecScape Sensor</h3>
+                        <p>
+                            UW-Madison capstone: sensor software for a network of
+                            software-defined radios that monitor how the radio
+                            spectrum is used. I built a simulated radio source
+                            (tone, AM, FM, noise, and FM-modulated audio) with IQ
+                            record and replay, so the whole <b>Python</b> pipeline
+                            can be tested without radio hardware.
+                        </p>
+                        <p>
+                            I also added GPS integration through gpsd, which tags
+                            every measurement with the sensor's position,
+                            reconnects when gpsd drops, and is covered by unit
+                            tests.
+                        </p>
+                        <p class="tech">Python · GNU Radio · DSP · gpsd · MQTT · Avro · Docker · Linux</p>
+                    </article>
+                    <article class="card">
                         <h3>Spending Visualizer</h3>
                         <p>
                             A <b>Python</b> app that turns a Chime bank statement

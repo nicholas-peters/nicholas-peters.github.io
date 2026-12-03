@@ -232,35 +232,40 @@ a.btn {
 /* Skills */
 
 .skill-groups {
-    display: flex;
-    flex-direction: column;
-    gap: 1.75rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
     width: 100%;
-    max-width: 800px;
     margin: auto 0;
-    text-align: left;
+}
+
+.skill-group {
+    padding: 1.5rem;
+    background-color: var(--color-card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
 }
 
 .skill-group h3 {
-    margin-bottom: 0.75rem;
-    font-size: 0.9rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--color-accent-dark);
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid var(--color-accent);
+    color: var(--color-heading);
 }
 
 .skills {
     list-style: none;
     display: flex;
     flex-wrap: wrap;
-    gap: 0.75rem;
+    justify-content: center;
+    gap: 0.5rem;
 }
 
 .skills li {
-    padding: 0.6rem 1.1rem;
-    background-color: var(--color-card);
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
+    padding: 0.35rem 0.85rem;
+    background-color: white;
+    border-radius: 999px;
+    font-size: 0.95rem;
     font-weight: 600;
     color: var(--color-heading);
 }
@@ -344,13 +349,12 @@ a.btn {
         grid-template-columns: 1fr;
     }
 
-    .skills {
-        gap: 0.5rem;
+    .skill-groups {
+        grid-template-columns: 1fr;
     }
 
-    .skills li {
-        padding: 0.5rem 0.9rem;
-        font-size: 0.95rem;
+    .skill-group {
+        padding: 1.25rem;
     }
 
     .nav {
